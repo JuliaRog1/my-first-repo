@@ -1,0 +1,3 @@
+# MRI Imaging
+MRI uses strong magnetic fields to create detailed images of the body.
+It is widely used in medical diagnostics and research.
